@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .container{
+      width: 100%;
+      max-width: 1100px;
+      margin: 32px auto;
+    }
+    .container>nav{
+      display: flex;
+      border: 1px solid black;
+      justify-content: space-between;
+
+      color: #1e79da;
+      box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+      border: none;
+      padding-left: 15px;
+    }
+    .container>nav>div:nth-child(2){
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      font-family: 'Times New Roman', Times, serif;
+      font-size: 12px;
+      color: #3c87d7;
+      font-weight: 600;
+    }
+    .download{
+      background-color:#FF0000;
+      padding: 10px;
+      color: white;
+      font-weight: 400;
+      font-size: medium;
+      border: none;
+      justify-content: center;
+      align-items: center;
+      margin: 20px;
+    }
+    .food_items{
+      border: 1px solid black;
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      align-items: center;
+      text-align: center;
+      background-color:#FF0000;
+      padding: 20px;
+    }
+    .food_items img{
+      height:60%;
+      width: 40%;
+      text-align: center;
+      align-items: center;
+    }
+    .para{
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-size: 10px;
+    }
+   .food_items>button{
+    color: #FF0000;
+   }
+  </style>
+</head>
+<body>
+  <div class="container">
+  <nav class="nav_section">
+    <div>
+      <h1>Domino's Pizza</h1>
+    </div>
+    <div class="para_section">
+      <p>OUR MENU</p>
+      <p>DOMINO'S STORES</p>
+      <p>GIFT CARD</p>
+      <p>CORPORATE ENQUIRY</p>
+      <p>CONTACT</p>
+    </div>
+    <div>
+      <button class="download">Download App</button>
+    </div>
+  </nav>
+  <section class="food_items">
+    <div>
+      <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-22/Screenshot%202022-12-22%20at%208.37.04%20AM_353938.png" alt="">
+      <div class="para">
+      <h3>VEG PIZZA</h3>
+      <p>A delight for veggie lovers! Choose from our wide range of delicious vegetarianpizzas,it's softer and tastier</p>
+      <button>VIWE ALL</button>
+      </div>
+      </div>
+    <div>
+      <img
+        src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-22/Screenshot%202022-12-22%20at%208.37.04%20AM_353938.png"
+        alt="">
+      <div class="para">
+        <h3>VEG PIZZA</h3>
+        <p>A delight for veggie lovers! Choose from our wide range of delicious vegetarianpizzas,it's softer and tastier</p>
+        <button>VIWE ALL</button>
+      </div>
+    </div>
+    <div>
+      <img
+        src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-22/Screenshot%202022-12-22%20at%208.37.04%20AM_353938.png"
+        alt="">
+      <div class="para">
+        <h3>VEG PIZZA</h3>
+        <p>A delight for veggie lovers! Choose from our wide range of delicious vegetarianpizzas,it's softer and tastier</p>
+        <button>VIWE ALL</button>
+      </div>
+    </div>
+  </section>
+  </div>
+</body>
+</html>
